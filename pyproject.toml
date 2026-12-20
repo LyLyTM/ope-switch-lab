@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ope-switch-lab"
+version = "0.1.0"
+description = "Exact small-MDP laboratory for target-covered off-policy evaluation via policy replacement (arXiv:2612.28655)"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools]
+packages = ["ope_switch_lab"]
